@@ -48,3 +48,15 @@ def get_country_medal_records(db: Session) -> List[CountryCount]:
     )
 
     return results
+
+
+def get_athlete_country(db: Session) -> List[CountryCount]:
+
+    results = (
+        db.query(Athlete.team, func.count(Athlete.team).label("country_medal_count"))
+        .distinct(Athlete.team)
+        .group_by(Athlete.team)
+        .all()
+    )
+
+    return results
