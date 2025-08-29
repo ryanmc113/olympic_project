@@ -60,3 +60,9 @@ def get_athlete_country(db: Session) -> List[CountryCount]:
     )
 
     return results
+
+
+def this_is_a_test():
+    this = "this may break"
+
+    return this
