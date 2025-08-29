@@ -50,7 +50,6 @@ def get_country_medal_records(db: Session) -> List[CountryCount]:
     return results
 
 
-<<<<<<< HEAD
 def get_athlete_country(db: Session) -> List[CountryCount]:
 
     results = (
@@ -61,9 +60,9 @@ def get_athlete_country(db: Session) -> List[CountryCount]:
     )
 
     return results
-=======
+
+
 def this_is_a_test():
     this = "this may break"
 
     return this
->>>>>>> 3e1801c (this is more practice)
